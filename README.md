@@ -50,12 +50,18 @@ To fully benefit from this notebook, the reader should have basic knowledge of:
 - Linear algebra fundamentals
 - Basic Python programming
 - NumPy and Matplotlib libraries
-- 
-  practice questions using matlab
+-
+ practice questions using matlab
 
   1.Using Matlab or Python, produce a stem plot of x[n] = cos(n/4), verify that N =
   8 
 ---solution
   <img width="1863" height="861" alt="image" src="https://github.com/user-attachments/assets/e98fec0c-a00d-4066-8b6c-76eb7a3cdcd6" />
 
----
+other questions
+<img width="738" height="1600" alt="WhatsApp Image 2026-05-27 at 19 20 13" src="https://github.com/user-attachments/assets/d815a983-6944-4d5b-bb50-d14152452d78" />
+<img width="1919" height="703" alt="image" src="https://github.com/user-attachments/assets/a8f31160-494b-4269-904e-a93780f26a87" />
+
+
+
+
