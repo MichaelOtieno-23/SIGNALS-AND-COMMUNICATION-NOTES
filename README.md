@@ -50,20 +50,12 @@ To fully benefit from this notebook, the reader should have basic knowledge of:
 - Linear algebra fundamentals
 - Basic Python programming
 - NumPy and Matplotlib libraries
-# Python Libraries Used
+- 
+  practice questions using matlab
 
-| Library      | Purpose                               |
-| ------------ | ------------------------------------- |
-| NumPy        | Numerical computation                 |
-| Matplotlib   | Signal visualization                  |
-| SciPy        | Signal processing tools               |
-| SymPy        | Symbolic mathematics                  |
-| pathlib      | Paths                                 |
-| os           | Operating system operations and paths |
-| warnings     | ignore warnings                       |
-| seaborn      | Signal Visualisation                  |
-| plotly       | Interactive Visualisation             |
-| scienceplots | Scientific Plot Themes                |
+  1.Using Matlab or Python, produce a stem plot of x[n] = cos(n/4), verify that N =
+  8 
+---solution
+  <img width="1863" height="861" alt="image" src="https://github.com/user-attachments/assets/e98fec0c-a00d-4066-8b6c-76eb7a3cdcd6" />
 
----
 ---
