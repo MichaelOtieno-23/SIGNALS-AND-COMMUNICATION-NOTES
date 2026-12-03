@@ -8,9 +8,6 @@
 Prepared by
 
 **Michael Otieno**
-
-Department of Electrical and Electronic Engineering
-
 </div>
 
 ---
